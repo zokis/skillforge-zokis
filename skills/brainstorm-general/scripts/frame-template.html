@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Brainstorm Companion</title>
+  <style>
+    :root { --bg:#f5f1ea; --panel:#fff; --text:#1f1b16; --muted:#6e6256; --border:#ddd3c5; --accent:#2f6f5e; }
+    body { margin:0; font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: linear-gradient(180deg,#f7f2e9,#efe7da); color:var(--text); }
+    .frame { max-width: 1120px; margin: 0 auto; padding: 24px; }
+    .screen { background: var(--panel); border:1px solid var(--border); border-radius:18px; min-height: 70vh; overflow:hidden; box-shadow: 0 18px 60px rgba(34,24,15,.08); }
+    .status { padding: 12px 16px; border-bottom:1px solid var(--border); color:var(--muted); background: #fbf8f2; }
+    .status strong { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <div class="screen">
+      <div class="status"><strong>Brainstorm Companion</strong> - click choices in the browser, continue in the terminal</div>
+      {{CONTENT}}
+    </div>
+  </div>
+  <script src="/helper.js"></script>
+</body>
+</html>

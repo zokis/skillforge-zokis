@@ -1,0 +1,22 @@
+.DS_Store
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+.claude/
+.skillforge/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# User brain-dumps live in notes/ but are not committed.
+# The repo only ships an example file plus the empty .archive/ placeholder.
+notes/*
+!notes/example-brain-dump.md
+!notes/.archive/
+notes/.archive/*
+!notes/.archive/.gitkeep
